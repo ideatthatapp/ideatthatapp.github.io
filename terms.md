@@ -24,6 +24,13 @@ automatically unless canceled at least 24 hours before the current period ends.
 Subscriptions can be managed in Apple Account settings. Any introductory free
 trial is available only to eligible new subscribers as determined by Apple.
 
+## Apple Standard EULA
+
+The license to use the iOS app is also governed by the
+[Apple Standard Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+If these terms conflict with the Apple Standard EULA about the license to use the
+iOS app, the Apple Standard EULA controls.
+
 Recipe submitters must have the right to share submitted text and images. By
 submitting content, they permit I’d Eat That to review, edit, display, and distribute
 approved submissions in the app. We may reject or remove content that is unsafe,
